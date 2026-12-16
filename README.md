@@ -51,8 +51,6 @@ Reads company documents and rebuilds how the organisation works as a searchable 
 |---|---|
 | [Financial data pipeline](https://github.com/shayanponnannamalchira/Python_Data_Viz) | Charts five years of US bank stock prices and uploads the result to AWS S3. |
 | [Bank transaction classifier](https://github.com/shayanponnannamalchira/Bank_Transaction_Classifier) | Sorts noisy transaction text into budget categories with TF-IDF and logistic regression. |
-| [Fake news detector](https://github.com/shayanponnannamalchira/Fake-News-Detector) | Guided project: classifies news articles as real or fake. |
-| [NVDA price modelling](https://github.com/shayanponnannamalchira/Stock-Price-Prediction) | Learning exercise: compares three support vector regression kernels and shows why they fail here. |
 
 ## Toolbox
 
