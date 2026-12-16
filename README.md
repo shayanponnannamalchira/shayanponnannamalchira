@@ -30,7 +30,6 @@
 | [Automated financial pipeline](https://github.com/shayanponnannamalchira/Python_Data_Viz) | Charts five years of bank stock prices and publishes them with AWS EC2, S3 and cron. |
 | [Bank transaction classifier](https://github.com/shayanponnannamalchira/Bank_Transaction_Classifier) | Sorts noisy transaction text into budget categories with TF-IDF and logistic regression. |
 | [Fake news detector](https://github.com/shayanponnannamalchira/Fake-News-Detector) | Classifies news articles as real or fake with 92.66% test accuracy. |
-| [Rockfall prediction](https://github.com/shayanponnannamalchira/Rockfall_Prediction) | Prototype combining terrain, sensor and drone data, with a synthetic data generator. |
 | [NVDA price modelling](https://github.com/shayanponnannamalchira/Stock-Price-Prediction) | Compares three support vector regression kernels on NVIDIA stock prices. |
 
 ## Interests
