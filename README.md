@@ -45,13 +45,6 @@ Reads company documents and rebuilds how the organisation works as a searchable 
 
 `Python` `SQLite` `JavaScript` `GitHub Actions`
 
-## Smaller projects
-
-| Project | What it does |
-|---|---|
-| [Financial data pipeline](https://github.com/shayanponnannamalchira/Python_Data_Viz) | Charts five years of US bank stock prices and uploads the result to AWS S3. |
-| [Bank transaction classifier](https://github.com/shayanponnannamalchira/Bank_Transaction_Classifier) | Sorts noisy transaction text into budget categories with TF-IDF and logistic regression. |
-
 ## Toolbox
 
 | Area | Tools |
@@ -59,4 +52,4 @@ Reads company documents and rebuilds how the organisation works as a searchable 
 | Languages | Python, C, C++ |
 | Data and machine learning | pandas, NumPy, scikit-learn, PyTorch, statsmodels |
 | Dashboards and charts | Streamlit, Plotly, Matplotlib |
-| Engineering | Git, GitHub Actions, pytest, AWS (EC2, S3) |
+| Engineering | Git, GitHub Actions, pytest |
