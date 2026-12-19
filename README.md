@@ -20,6 +20,7 @@ Finds calm, transitional and turbulent periods in 19 years of Indian stock marke
 - **Testing:** walk-forward evaluation with Indian trading costs, and unit tests that check for look-ahead bias.
 - **Result:** the hidden Markov model labelled 77% of COVID-2020 days as turbulent and 0% of calm 2017. No strategy reliably beat buy-and-hold.
 - **Lesson:** the best backtest (Sharpe 0.61) turned out to be seed luck. Across five random seeds it averaged 0.45.
+- **Follow-up:** sizing positions from regime probabilities cut the maximum drawdown from 38% to 28%, close to plain trailing volatility (30%). Trailing volatility also forecast next-month risk better than the regimes did.
 
 `Python` `scikit-learn` `PyTorch` `hmmlearn` `Streamlit`
 
@@ -27,9 +28,9 @@ Finds calm, transitional and turbulent periods in 19 years of Indian stock marke
 
 Finds cointegrated stock pairs, backtests a mean-reversion strategy after costs, and shows current signals in an interactive dashboard.
 
-- **Testing:** pairs are chosen on 2019-2022 data and tested from 2023 onwards.
-- **Result:** 5.1% return on US banks with a Sharpe ratio of 0.28. The confidence interval includes zero, so I do not claim an edge.
-- **Lesson:** running on real data exposed two bugs that the first unit tests missed. Both now have regression tests.
+- **Testing:** pairs are chosen on 2019-2022 data and tested from 2023 onwards. Each pair must pass Engle-Granger in both directions and a Johansen test.
+- **Result:** 0.4% return on US banks (Sharpe 0.05) and 5.6% on energy stocks (Sharpe 0.35). Every confidence interval includes zero, so I do not claim an edge.
+- **Lesson:** an earlier 5.1% bank return depended on the order of the stock list. Testing pairs both ways removed it.
 
 `Python` `pandas` `statsmodels` `scikit-learn` `Streamlit`
 
@@ -41,7 +42,8 @@ Reads company documents and rebuilds how the organisation works as a searchable 
 
 - **Design:** the core uses only the Python standard library and runs locally, with a web interface and a command line.
 - **Evidence:** every finding keeps the sentence it came from, so it can be checked.
-- **Testing:** 54 tests, run automatically on Linux and Windows.
+- **Accuracy:** on held-out documents labelled by hand, 92% of the relations it finds are correct, and it finds 63% of them.
+- **Testing:** 58 tests, run automatically on Linux and Windows.
 
 `Python` `SQLite` `JavaScript` `GitHub Actions`
 
@@ -49,7 +51,7 @@ Reads company documents and rebuilds how the organisation works as a searchable 
 
 | Area | Tools |
 |---|---|
-| Languages | Python, C, C++ |
-| Data and machine learning | pandas, NumPy, scikit-learn, PyTorch, statsmodels |
+| Languages | Python, SQL, C, C++ |
+| Data and machine learning | pandas, NumPy, scikit-learn, PyTorch, statsmodels, DuckDB |
 | Dashboards and charts | Streamlit, Plotly, Matplotlib |
 | Engineering | Git, GitHub Actions, pytest |
