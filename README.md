@@ -24,6 +24,8 @@ Finds calm, transitional and turbulent periods in 19 years of Indian stock marke
 
 `Python` `scikit-learn` `PyTorch` `hmmlearn` `Streamlit`
 
+**[Live dashboard](https://nifty-regimes.streamlit.app/)**
+
 ### [Pairs-trading statistical arbitrage](https://github.com/shayanponnannamalchira/pairs_trading_statistical_arbitrage)
 
 Finds cointegrated stock pairs, backtests a mean-reversion strategy after costs, and shows current signals in an interactive dashboard.
@@ -34,7 +36,9 @@ Finds cointegrated stock pairs, backtests a mean-reversion strategy after costs,
 
 `Python` `pandas` `statsmodels` `scikit-learn` `Streamlit`
 
-<a href="https://github.com/shayanponnannamalchira/pairs_trading_statistical_arbitrage"><img src="https://raw.githubusercontent.com/shayanponnannamalchira/pairs_trading_statistical_arbitrage/main/docs/dashboard.png" alt="Pairs-trading dashboard" width="100%"/></a>
+**[Live dashboard](https://pairs-stat-arb.streamlit.app/)**
+
+<a href="https://pairs-stat-arb.streamlit.app/"><img src="https://raw.githubusercontent.com/shayanponnannamalchira/pairs_trading_statistical_arbitrage/main/docs/dashboard.png" alt="Pairs-trading dashboard" width="100%"/></a>
 
 ### [DocReverse](https://github.com/shayanponnannamalchira/docreverse_project)
 
@@ -46,6 +50,16 @@ Reads company documents and rebuilds how the organisation works as a searchable 
 - **Testing:** 58 tests, run automatically on Linux and Windows.
 
 `Python` `SQLite` `JavaScript` `GitHub Actions`
+
+### [E-commerce analytics in SQL](https://github.com/shayanponnannamalchira/olist-sql-analytics)
+
+Answers business questions about 99,000 orders from the Olist marketplace in Brazil, with one tested SQL query per question.
+
+- **Result:** orders 8+ days late average 1.7 stars, against 4.3 for orders a week or more early. The gap barely changes when comparing late and on-time orders from the same seller.
+- **Also:** only 3% of customers ever ordered twice, and the top 5% of sellers make 53% of revenue.
+- **Testing:** every query runs on a six-order dataset with hand-worked answers.
+
+`SQL` `DuckDB` `Python` `pytest`
 
 ## Toolbox
 
