@@ -1,71 +1,90 @@
-<h1 align="center">Shayan Ponnanna Malchira</h1>
-
 <p align="center">
-  <b>B.Tech Computer Science student specialising in Data Analytics · Bangalore, India</b><br/>
-  I build machine learning and quantitative finance projects in Python, test them on data they have not seen,<br/>
-  and report what the results really show.
+  <img src="assets/banner.svg" width="100%" alt="Shayan Ponnanna Malchira: data analytics, machine learning and Python. The banner line is the NIFTY 50 index from 2012 to 2026, coloured by calm, transitional and turbulent periods.">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/shayan-ponnanna-m"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2" alt="LinkedIn"/></a>
-  <a href="mailto:shayanponnanna.m@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-D14836" alt="Email"/></a>
+  <b>B.Tech Computer Science student (2028), specialising in Data Analytics · Bangalore, India</b><br>
+  I turn messy data into answers people can check, and put them online as working apps.<br>
+  <b>Open to internships in data analytics, data science and Python development.</b>
 </p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/shayan-ponnanna-m"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:shayanponnanna.m@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0F766E?style=for-the-badge" alt="Email"></a>
+</p>
+
+## Short on time? Start here
+
+| Project | What it shows | Try it |
+|---|---|---|
+| [**Olist SQL analytics**](https://github.com/shayanponnannamalchira/olist-sql-analytics) | Found why late orders get bad reviews, across 99,000 orders | [Live dashboard](https://olist-sql-analyticss.streamlit.app/) |
+| [**DocReverse**](https://github.com/shayanponnannamalchira/docreverse_project) | Turns company documents into a searchable knowledge graph | [Live demo](https://docreverseproject.streamlit.app/) |
+| [**NIFTY 50 regimes**](https://github.com/shayanponnannamalchira/regime-detection-nifty_pattern_recognition) | Tested four machine learning models on 19 years of market data | [Live dashboard](https://nifty-regimes.streamlit.app/) |
+| [**Pairs trading**](https://github.com/shayanponnannamalchira/pairs_trading_statistical_arbitrage) | Tested a well-known trading strategy over 24 years of US stocks | [Live dashboard](https://pairs-stat-arb.streamlit.app/) |
+| [**MuscleHead**](https://github.com/shayanponnannamalchira/MuscleHead) | An offline Android gym log, built and released | [Download APK](https://github.com/shayanponnannamalchira/MuscleHead/releases/latest) |
+
+<sub>The live apps sleep when unused. If one is asleep, press the wake button and give it a moment.</sub>
 
 ## Featured projects
 
-### [Market regime detection on NIFTY 50](https://github.com/shayanponnannamalchira/regime-detection-nifty_pattern_recognition)
+### Olist: why do customers leave bad reviews?
 
-Finds calm, transitional and turbulent periods in 19 years of Indian stock market data, comparing a hidden Markov model, a Gaussian mixture, K-means and an LSTM autoencoder.
+**Many late orders were surveyed before the parcel had even arrived.** Those orders are 5% of deliveries but 29% of all 1 and 2 star reviews.
 
-- **Testing:** walk-forward evaluation with Indian trading costs, and unit tests that check for look-ahead bias.
-- **Result:** the hidden Markov model labelled 77% of COVID-2020 days as turbulent and 0% of calm 2017. No strategy reliably beat buy-and-hold.
-- **Lesson:** the best backtest (Sharpe 0.61) turned out to be seed luck. Across five random seeds it averaged 0.45.
-- **Follow-up:** sizing positions from regime probabilities cut the maximum drawdown from 38% to 28%, close to plain trailing volatility (30%). Trailing volatility also forecast next-month risk better than the regimes did.
+- **Recommendation:** hold the survey until delivery is confirmed, and A/B test the change. The test plan is included.
+- **Evidence:** orders surveyed early score 1.2 stars lower than equally late orders surveyed after arrival (95% CI 1.0 to 1.4).
+- **Quality:** 20 SQL queries, each tested on small data with answers worked out by hand.
 
-`Python` `scikit-learn` `PyTorch` `hmmlearn` `Streamlit`
+`SQL` `DuckDB` `Python` `Streamlit` `pytest`
 
-**[Live dashboard](https://nifty-regimes.streamlit.app/)**
+<a href="https://olist-sql-analyticss.streamlit.app/"><img src="https://raw.githubusercontent.com/shayanponnannamalchira/olist-sql-analytics/main/results/figures/survey_timing.png" width="100%" alt="Chart of review scores for late orders, split by whether the survey was sent before or after delivery"></a>
 
-### [Pairs-trading statistical arbitrage](https://github.com/shayanponnannamalchira/pairs_trading_statistical_arbitrage)
+### DocReverse: how does this company actually work?
 
-Finds cointegrated stock pairs, backtests a mean-reversion strategy after costs, and shows current signals in an interactive dashboard.
+**Reads policies, spreadsheets and emails, then maps who does what, in which system, and where the documents contradict each other.**
 
-- **Testing:** pairs are chosen on 2019-2022 data and tested from 2023 onwards. Each pair must pass Engle-Granger in both directions and a Johansen test.
-- **Result:** 0.4% return on US banks (Sharpe 0.05) and 5.6% on energy stocks (Sharpe 0.35). Every confidence interval includes zero, so I do not claim an edge.
-- **Lesson:** an earlier 5.1% bank return depended on the order of the stock list. Testing pairs both ways removed it.
+- **Accuracy:** 94% precision and 76% recall on eight held-out synthetic documents, up from 73% and 15% in the first version.
+- **Engineering:** the core uses only the Python standard library, including its own Word, Excel and PowerPoint parsers.
+- **Quality:** 118 tests, run automatically on Linux and Windows. Every finding quotes the sentence it came from.
 
-`Python` `pandas` `statsmodels` `scikit-learn` `Streamlit`
+`Python` `SQLite` `NLP` `Knowledge graphs` `GitHub Actions`
 
-**[Live dashboard](https://pairs-stat-arb.streamlit.app/)**
+<a href="https://docreverseproject.streamlit.app/"><img src="https://raw.githubusercontent.com/shayanponnannamalchira/docreverse_project/main/docs/images/overview.png" width="100%" alt="DocReverse overview page listing document conflicts with the evidence for each"></a>
 
-<a href="https://pairs-stat-arb.streamlit.app/"><img src="https://raw.githubusercontent.com/shayanponnannamalchira/pairs_trading_statistical_arbitrage/main/docs/dashboard.png" alt="Pairs-trading dashboard" width="100%"/></a>
+### NIFTY 50: can machine learning spot turbulent markets?
 
-### [DocReverse](https://github.com/shayanponnannamalchira/docreverse_project)
+**Yes, but it does not beat buy-and-hold.** The hidden Markov model labelled 77% of COVID crash days as turbulent and 0% of calm 2017. That is the line in the banner above.
 
-Reads company documents and rebuilds how the organisation works as a searchable knowledge graph: who does what, in which system, and where the documents contradict each other.
+- **What did help:** adding India VIX cut volatility forecast loss by 15% against a standard model (p = 0.003).
+- **Checked twice:** the best backtest, a Sharpe ratio of 0.61, averaged only 0.45 over five random seeds, so I report it as luck.
+- **Repeated:** the volatility test was also run on five other countries, with the design committed first.
 
-- **Design:** the core uses only the Python standard library and runs locally, with a web interface and a command line.
-- **Evidence:** every finding keeps the sentence it came from, so it can be checked.
-- **Accuracy:** on held-out documents labelled by hand, 92% of the relations it finds are correct, and it finds 63% of them.
-- **Testing:** 58 tests, run automatically on Linux and Windows.
+`Python` `PyTorch` `scikit-learn` `hmmlearn` `Streamlit`
 
-`Python` `SQLite` `JavaScript` `GitHub Actions`
+### Pairs trading: does the classic strategy still work?
 
-### [E-commerce analytics in SQL](https://github.com/shayanponnannamalchira/olist-sql-analytics)
+**Not reliably, after costs.** Over 1,086 trades from 2015 to 2026 it earned a Sharpe ratio of 0.13, and random pairs did at least as well 17% of the time.
 
-Answers business questions about 99,000 orders from the Olist marketplace in Brazil, with one tested SQL query per question.
+- **Fair test:** I improved the strategy, committed the pass mark, then ran it once on unseen data. It failed, and I published that.
+- **Engineering:** a walk-forward engine covering 20,926 pair tests, with tests that catch any use of future prices.
 
-- **Result:** orders 8+ days late average 1.7 stars, against 4.3 for orders a week or more early. The gap barely changes when comparing late and on-time orders from the same seller.
-- **Also:** only 3% of customers ever ordered twice, and the top 5% of sellers make 53% of revenue.
-- **Testing:** every query runs on a six-order dataset with hand-worked answers.
+`Python` `pandas` `statsmodels` `scikit-learn` `Plotly`
 
-`SQL` `DuckDB` `Python` `pytest`
+### MuscleHead: a gym log that stays on your phone
+
+**An Android app with no account and no cloud.** It detects personal records, plans workouts and keeps a photo and video calendar, with single-file backup and restore.
+
+`TypeScript` `React Native` `Expo`
 
 ## Toolbox
 
 | Area | Tools |
 |---|---|
-| Languages | Python, SQL, C, C++ |
-| Data and machine learning | pandas, NumPy, scikit-learn, PyTorch, statsmodels, DuckDB |
-| Dashboards and charts | Streamlit, Plotly, Matplotlib |
-| Engineering | Git, GitHub Actions, pytest |
+| **Languages** | Python, SQL, TypeScript, C, C++ |
+| **Data and machine learning** | pandas, NumPy, scikit-learn, PyTorch, statsmodels, DuckDB |
+| **Dashboards and charts** | Streamlit, Plotly, Matplotlib |
+| **Engineering** | Git, GitHub Actions, pytest |
+
+## Let's talk
+
+Hiring, or curious about a project? [Email me](mailto:shayanponnanna.m@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/shayan-ponnanna-m).
