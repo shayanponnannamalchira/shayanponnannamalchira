@@ -5,7 +5,6 @@
 <p align="center">
   <b>B.Tech Computer Science student (2028), specialising in Data Analytics · Bangalore, India</b><br>
   I turn messy data into answers people can check, and put them online as working apps.<br>
-  <b>Open to internships in data analytics, data science and Python development.</b>
 </p>
 
 <p align="center">
